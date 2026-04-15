@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Purple Consulting Theme — Neutral Foundation (mapped to steel-* for compatibility) */
+  --color-steel-50: #F4F3F7;   /* Light Gray — page backgrounds */
+  --color-steel-100: #E8D5F5;  /* Soft Lavender — light accents */
+  --color-steel-200: #8E8EA0;  /* Cool Gray — borders, dividers */
+  --color-steel-300: #8E8EA0;  /* Cool Gray */
+  --color-steel-400: #4A4A5A;  /* Slate — secondary text */
+  --color-steel-500: #4A4A5A;  /* Slate — captions */
+  --color-steel-600: #4A4A5A;  /* Slate */
+  --color-steel-700: #2D2D3D;  /* Charcoal — body text */
+  --color-steel-800: #5C1A6E;  /* Rich Purple — dark UI elements */
+  --color-steel-900: #2D2D3D;  /* Charcoal — primary text */
+
+  /* Primary Purple */
+  --color-purple-deep: #7B2D8E;
+  --color-purple-rich: #5C1A6E;
+  --color-purple-vivid: #A020F0;
+  --color-purple-soft: #E8D5F5;
+
+  /* Accent Colors */
+  --color-mint: #00B4A0;       /* Teal — success, positive KPIs */
+  --color-mint-light: #e6f9f6;
+  --color-amber-brand: #D4A843; /* Gold — warnings, highlights */
+  --color-amber-light: #fdf6e3;
+  --color-coral: #E8636E;       /* Coral — errors, critical */
+  --color-coral-light: #fdeaec;
+  --color-sky-brand: #5B9BD5;   /* Sky Blue — informational */
+  --color-sky-light: #eaf2fb;
+  --color-indigo-brand: #7B2D8E; /* Deep Purple — primary interactive */
+  --color-indigo-light: #E8D5F5;
+
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Consolas', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F4F3F7;
+  color: #2D2D3D;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { min-height: 100vh; }
+
+.metric-value {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+@keyframes tick-up {
+  from { transform: translateY(8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-tick { animation: tick-up 0.3s ease-out; }
